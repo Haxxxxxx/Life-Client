@@ -109,6 +109,15 @@ const NAV_ITEMS = [
     ),
   },
   {
+    href: "/feedback",
+    label: "Feedback",
+    icon: icon(
+      <>
+        <path d="M21 11.5 A8.5 7.5 0 0 1 12 19 A9.5 9.5 0 0 1 8.5 18.4 L3 20 L4.6 15.4 A7.3 7.3 0 0 1 3 11.5 A8.5 7.5 0 0 1 12 4 A8.5 7.5 0 0 1 21 11.5 Z" />
+      </>,
+    ),
+  },
+  {
     href: "/profile",
     label: "Profile",
     icon: icon(
